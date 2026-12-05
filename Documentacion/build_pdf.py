@@ -22,7 +22,7 @@ OUT_PDF = DOCS / "plano_campo_golf.pdf"
 # Rellenar cuando estén publicados
 BUILD_URL = "https://mdiaz-ai.github.io/campo-golf-valdeencinas/"
 REPO_URL = "https://github.com/Mdiaz-ai/campo-golf-valdeencinas"
-AUTORES = ["Miguel Díaz", "(compañero/a 2)", "(compañero/a 3)"]
+AUTORES = ["Miguel Díaz", "Juan Esteban de la Iglesia", "(compañero/a 3)"]
 
 
 def svg(name):
