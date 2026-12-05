@@ -1,0 +1,10 @@
+# Git detecta solo qué es texto y qué es binario (los .asset de Unity pueden ser de los dos tipos)
+* text=auto
+*.cs diff=csharp
+*.png binary
+*.jpg binary
+*.exr binary
+*.hdr binary
+*.pdf binary
+Assets/Scenes/**/LightingData.asset binary
+Assets/Art/Terreno/*.asset binary
