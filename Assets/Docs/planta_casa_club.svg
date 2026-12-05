@@ -1,0 +1,212 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1390' height='752' viewBox='0 0 1390 752' font-family='Segoe UI, Arial, sans-serif'>
+<rect width='1390' height='752' fill='#fff'/>
+<text x='70' y='34' font-size='22' font-weight='700' fill='#1f4d2b'>Casa club · planta (20 × 12 m = 240 m²) · módulo 2 × 2 m</text>
+<rect x='70' y='110' width='920' height='552' fill='#f1ece2'/>
+<line x1='162' y1='662' x2='162' y2='110' stroke='#bbb' stroke-dasharray='3 3'/>
+<line x1='254' y1='662' x2='254' y2='110' stroke='#bbb' stroke-dasharray='3 3'/>
+<line x1='346' y1='662' x2='346' y2='110' stroke='#bbb' stroke-dasharray='3 3'/>
+<line x1='438' y1='662' x2='438' y2='110' stroke='#bbb' stroke-dasharray='3 3'/>
+<line x1='530' y1='662' x2='530' y2='110' stroke='#bbb' stroke-dasharray='3 3'/>
+<line x1='622' y1='662' x2='622' y2='110' stroke='#bbb' stroke-dasharray='3 3'/>
+<line x1='714' y1='662' x2='714' y2='110' stroke='#bbb' stroke-dasharray='3 3'/>
+<line x1='806' y1='662' x2='806' y2='110' stroke='#bbb' stroke-dasharray='3 3'/>
+<line x1='898' y1='662' x2='898' y2='110' stroke='#bbb' stroke-dasharray='3 3'/>
+<line x1='70' y1='570' x2='990' y2='570' stroke='#bbb' stroke-dasharray='3 3'/>
+<line x1='70' y1='478' x2='990' y2='478' stroke='#bbb' stroke-dasharray='3 3'/>
+<line x1='70' y1='386' x2='990' y2='386' stroke='#bbb' stroke-dasharray='3 3'/>
+<line x1='70' y1='294' x2='990' y2='294' stroke='#bbb' stroke-dasharray='3 3'/>
+<line x1='70' y1='202' x2='990' y2='202' stroke='#bbb' stroke-dasharray='3 3'/>
+<line x1='70' y1='662' x2='162' y2='662' stroke='#333' stroke-width='9.2' stroke-linecap='square'/>
+<text x='116' y='652' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>W</text>
+<line x1='162' y1='662' x2='254' y2='662' stroke='#333' stroke-width='9.2'/>
+<line x1='166.6' y1='662' x2='249.4' y2='662' stroke='#8fd3ff' stroke-width='5.06'/>
+<text x='208' y='652' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>V</text>
+<line x1='254' y1='662' x2='346' y2='662' stroke='#333' stroke-width='9.2'/>
+<line x1='258.6' y1='662' x2='341.4' y2='662' stroke='#8fd3ff' stroke-width='5.06'/>
+<text x='300' y='652' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>V</text>
+<line x1='346' y1='662' x2='438' y2='662' stroke='#333' stroke-width='9.2' stroke-linecap='square'/>
+<text x='392' y='652' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>W</text>
+<line x1='438' y1='662' x2='444.9' y2='662' stroke='#333' stroke-width='9.2'/><line x1='523.1' y1='662' x2='530' y2='662' stroke='#333' stroke-width='9.2'/>
+<line x1='444.9' y1='662' x2='444.9' y2='583.8' stroke='#8a6a45' stroke-width='2'/>
+<path d='M444.9,583.8 A78.2,78.2 0 0,1 523.1,662' fill='none' stroke='#8a6a45' stroke-width='1' stroke-dasharray='3 2'/>
+<text x='484' y='652' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>D</text>
+<line x1='530' y1='662' x2='536.9' y2='662' stroke='#333' stroke-width='9.2'/><line x1='615.1' y1='662' x2='622' y2='662' stroke='#333' stroke-width='9.2'/>
+<line x1='536.9' y1='662' x2='536.9' y2='583.8' stroke='#8a6a45' stroke-width='2'/>
+<path d='M536.9,583.8 A78.2,78.2 0 0,1 615.1,662' fill='none' stroke='#8a6a45' stroke-width='1' stroke-dasharray='3 2'/>
+<text x='576' y='652' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>D</text>
+<line x1='622' y1='662' x2='714' y2='662' stroke='#333' stroke-width='9.2' stroke-linecap='square'/>
+<text x='668' y='652' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>W</text>
+<line x1='714' y1='662' x2='806' y2='662' stroke='#333' stroke-width='9.2'/>
+<line x1='718.6' y1='662' x2='801.4' y2='662' stroke='#8fd3ff' stroke-width='5.06'/>
+<text x='760' y='652' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>V</text>
+<line x1='806' y1='662' x2='898' y2='662' stroke='#333' stroke-width='9.2'/>
+<line x1='810.6' y1='662' x2='893.4' y2='662' stroke='#8fd3ff' stroke-width='5.06'/>
+<text x='852' y='652' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>V</text>
+<line x1='898' y1='662' x2='990' y2='662' stroke='#333' stroke-width='9.2' stroke-linecap='square'/>
+<text x='944' y='652' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>W</text>
+<line x1='70' y1='110' x2='162' y2='110' stroke='#333' stroke-width='9.2' stroke-linecap='square'/>
+<text x='116' y='128' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>W</text>
+<line x1='162' y1='110' x2='254' y2='110' stroke='#333' stroke-width='9.2'/>
+<line x1='166.6' y1='110' x2='249.4' y2='110' stroke='#8fd3ff' stroke-width='5.06'/>
+<text x='208' y='128' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>V</text>
+<line x1='254' y1='110' x2='346' y2='110' stroke='#333' stroke-width='9.2' stroke-linecap='square'/>
+<text x='300' y='128' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>W</text>
+<line x1='346' y1='110' x2='438' y2='110' stroke='#333' stroke-width='9.2' stroke-linecap='square'/>
+<text x='392' y='128' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>W</text>
+<line x1='438' y1='110' x2='530' y2='110' stroke='#333' stroke-width='9.2'/>
+<line x1='442.6' y1='110' x2='525.4' y2='110' stroke='#8fd3ff' stroke-width='5.06'/>
+<text x='484' y='128' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>V</text>
+<line x1='530' y1='110' x2='536.9' y2='110' stroke='#333' stroke-width='9.2'/><line x1='615.1' y1='110' x2='622' y2='110' stroke='#333' stroke-width='9.2'/>
+<line x1='536.9' y1='110' x2='536.9' y2='188.2' stroke='#8a6a45' stroke-width='2'/>
+<path d='M536.9,188.2 A78.2,78.2 0 0,0 615.1,110' fill='none' stroke='#8a6a45' stroke-width='1' stroke-dasharray='3 2'/>
+<text x='576' y='128' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>D</text>
+<line x1='622' y1='110' x2='628.9' y2='110' stroke='#333' stroke-width='9.2'/><line x1='707.1' y1='110' x2='714' y2='110' stroke='#333' stroke-width='9.2'/>
+<line x1='628.9' y1='110' x2='628.9' y2='188.2' stroke='#8a6a45' stroke-width='2'/>
+<path d='M628.9,188.2 A78.2,78.2 0 0,0 707.1,110' fill='none' stroke='#8a6a45' stroke-width='1' stroke-dasharray='3 2'/>
+<text x='668' y='128' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>D</text>
+<line x1='714' y1='110' x2='806' y2='110' stroke='#333' stroke-width='9.2'/>
+<line x1='718.6' y1='110' x2='801.4' y2='110' stroke='#8fd3ff' stroke-width='5.06'/>
+<text x='760' y='128' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>V</text>
+<line x1='806' y1='110' x2='898' y2='110' stroke='#333' stroke-width='9.2'/>
+<line x1='810.6' y1='110' x2='893.4' y2='110' stroke='#8fd3ff' stroke-width='5.06'/>
+<text x='852' y='128' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>V</text>
+<line x1='898' y1='110' x2='990' y2='110' stroke='#333' stroke-width='9.2' stroke-linecap='square'/>
+<text x='944' y='128' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>W</text>
+<line x1='70' y1='662' x2='70' y2='570' stroke='#333' stroke-width='9.2' stroke-linecap='square'/>
+<text x='84' y='620' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>W</text>
+<line x1='70' y1='570' x2='70' y2='478' stroke='#333' stroke-width='9.2'/>
+<line x1='70' y1='565.4' x2='70' y2='482.6' stroke='#8fd3ff' stroke-width='5.06'/>
+<text x='84' y='528' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>V</text>
+<line x1='70' y1='478' x2='70' y2='386' stroke='#333' stroke-width='9.2' stroke-linecap='square'/>
+<text x='84' y='436' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>W</text>
+<line x1='70' y1='386' x2='70' y2='294' stroke='#333' stroke-width='9.2' stroke-linecap='square'/>
+<text x='84' y='344' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>W</text>
+<line x1='70' y1='294' x2='70' y2='202' stroke='#333' stroke-width='9.2'/>
+<line x1='70' y1='289.4' x2='70' y2='206.6' stroke='#8fd3ff' stroke-width='5.06'/>
+<text x='84' y='252' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>V</text>
+<line x1='70' y1='202' x2='70' y2='110' stroke='#333' stroke-width='9.2' stroke-linecap='square'/>
+<text x='84' y='160' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>W</text>
+<line x1='990' y1='662' x2='990' y2='570' stroke='#333' stroke-width='9.2' stroke-linecap='square'/>
+<text x='976' y='620' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>W</text>
+<line x1='990' y1='570' x2='990' y2='478' stroke='#333' stroke-width='9.2'/>
+<line x1='990' y1='565.4' x2='990' y2='482.6' stroke='#8fd3ff' stroke-width='5.06'/>
+<text x='976' y='528' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>V</text>
+<line x1='990' y1='478' x2='990' y2='386' stroke='#333' stroke-width='9.2' stroke-linecap='square'/>
+<text x='976' y='436' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>W</text>
+<line x1='990' y1='386' x2='990' y2='294' stroke='#333' stroke-width='9.2'/>
+<line x1='990' y1='381.4' x2='990' y2='298.6' stroke='#8fd3ff' stroke-width='5.06'/>
+<text x='976' y='344' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>V</text>
+<line x1='990' y1='294' x2='990' y2='287.1' stroke='#333' stroke-width='9.2'/><line x1='990' y1='208.9' x2='990' y2='202' stroke='#333' stroke-width='9.2'/>
+<line x1='990' y1='287.1' x2='911.8' y2='287.1' stroke='#8a6a45' stroke-width='2'/>
+<path d='M911.8,287.1 A78.2,78.2 0 0,1 990,208.9' fill='none' stroke='#8a6a45' stroke-width='1' stroke-dasharray='3 2'/>
+<text x='976' y='252' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>D</text>
+<line x1='990' y1='202' x2='990' y2='110' stroke='#333' stroke-width='9.2'/>
+<line x1='990' y1='197.4' x2='990' y2='114.6' stroke='#8fd3ff' stroke-width='5.06'/>
+<text x='976' y='160' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>V</text>
+<line x1='346' y1='662' x2='346' y2='570' stroke='#333' stroke-width='9.2' stroke-linecap='square'/>
+<text x='360' y='620' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>W</text>
+<line x1='346' y1='570' x2='346' y2='563.1' stroke='#333' stroke-width='9.2'/><line x1='346' y1='484.9' x2='346' y2='478' stroke='#333' stroke-width='9.2'/>
+<line x1='346' y1='563.1' x2='424.2' y2='563.1' stroke='#8a6a45' stroke-width='2'/>
+<path d='M424.2,563.1 A78.2,78.2 0 0,0 346,484.9' fill='none' stroke='#8a6a45' stroke-width='1' stroke-dasharray='3 2'/>
+<text x='360' y='528' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>D</text>
+<line x1='346' y1='478' x2='346' y2='386' stroke='#333' stroke-width='9.2' stroke-linecap='square'/>
+<text x='360' y='436' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>W</text>
+<line x1='714' y1='662' x2='714' y2='570' stroke='#333' stroke-width='9.2' stroke-linecap='square'/>
+<text x='728' y='620' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>W</text>
+<line x1='714' y1='570' x2='714' y2='563.1' stroke='#333' stroke-width='9.2'/><line x1='714' y1='484.9' x2='714' y2='478' stroke='#333' stroke-width='9.2'/>
+<line x1='714' y1='563.1' x2='792.2' y2='563.1' stroke='#8a6a45' stroke-width='2'/>
+<path d='M792.2,563.1 A78.2,78.2 0 0,0 714,484.9' fill='none' stroke='#8a6a45' stroke-width='1' stroke-dasharray='3 2'/>
+<text x='728' y='528' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>D</text>
+<line x1='714' y1='478' x2='714' y2='386' stroke='#333' stroke-width='9.2' stroke-linecap='square'/>
+<text x='728' y='436' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>W</text>
+<line x1='70' y1='386' x2='162' y2='386' stroke='#333' stroke-width='9.2' stroke-linecap='square'/>
+<text x='116' y='376' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>W</text>
+<line x1='162' y1='386' x2='254' y2='386' stroke='#333' stroke-width='9.2' stroke-linecap='square'/>
+<text x='208' y='376' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>W</text>
+<line x1='254' y1='386' x2='346' y2='386' stroke='#333' stroke-width='9.2' stroke-linecap='square'/>
+<text x='300' y='376' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>W</text>
+<line x1='346' y1='386' x2='352.9' y2='386' stroke='#333' stroke-width='9.2'/><line x1='431.1' y1='386' x2='438' y2='386' stroke='#333' stroke-width='9.2'/>
+<line x1='352.9' y1='386' x2='352.9' y2='307.8' stroke='#8a6a45' stroke-width='2'/>
+<path d='M352.9,307.8 A78.2,78.2 0 0,1 431.1,386' fill='none' stroke='#8a6a45' stroke-width='1' stroke-dasharray='3 2'/>
+<text x='392' y='376' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>D</text>
+<line x1='438' y1='386' x2='530' y2='386' stroke='#333' stroke-width='9.2' stroke-linecap='square'/>
+<text x='484' y='376' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>W</text>
+<line x1='530' y1='386' x2='622' y2='386' stroke='#333' stroke-width='1' stroke-dasharray='2 3'/>
+<text x='576' y='376' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>O</text>
+<line x1='622' y1='386' x2='714' y2='386' stroke='#333' stroke-width='9.2' stroke-linecap='square'/>
+<text x='668' y='376' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>W</text>
+<line x1='714' y1='386' x2='806' y2='386' stroke='#333' stroke-width='9.2' stroke-linecap='square'/>
+<text x='760' y='376' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>W</text>
+<line x1='806' y1='386' x2='898' y2='386' stroke='#333' stroke-width='9.2' stroke-linecap='square'/>
+<text x='852' y='376' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>W</text>
+<line x1='898' y1='386' x2='990' y2='386' stroke='#333' stroke-width='9.2' stroke-linecap='square'/>
+<text x='944' y='376' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>W</text>
+<line x1='438' y1='386' x2='438' y2='294' stroke='#333' stroke-width='9.2' stroke-linecap='square'/>
+<text x='452' y='344' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>W</text>
+<line x1='438' y1='294' x2='438' y2='202' stroke='#333' stroke-width='9.2' stroke-linecap='square'/>
+<text x='452' y='252' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>W</text>
+<line x1='438' y1='202' x2='438' y2='110' stroke='#333' stroke-width='9.2' stroke-linecap='square'/>
+<text x='452' y='160' font-size='11' font-weight='700' text-anchor='middle' fill='#1f4d2b'>W</text>
+<text x='208' y='524' font-size='15' font-weight='700' text-anchor='middle' fill='#333'>Tienda</text>
+<text x='208' y='542' font-size='12' text-anchor='middle' fill='#666'>36 m² · suelo Suelo_Baldosa_2x2</text>
+<text x='530' y='524' font-size='15' font-weight='700' text-anchor='middle' fill='#333'>Recepción</text>
+<text x='530' y='542' font-size='12' text-anchor='middle' fill='#666'>48 m² · suelo Suelo_Baldosa_2x2</text>
+<text x='852' y='524' font-size='15' font-weight='700' text-anchor='middle' fill='#333'>Secretaría</text>
+<text x='852' y='542' font-size='12' text-anchor='middle' fill='#666'>36 m² · suelo Suelo_Baldosa_2x2</text>
+<text x='254' y='248' font-size='15' font-weight='700' text-anchor='middle' fill='#333'>Vestuarios</text>
+<text x='254' y='266' font-size='12' text-anchor='middle' fill='#666'>48 m² · suelo Suelo_Baldosa_2x2</text>
+<text x='714' y='248' font-size='15' font-weight='700' text-anchor='middle' fill='#333'>Bar «Hoyo 19»</text>
+<text x='714' y='266' font-size='12' text-anchor='middle' fill='#666'>72 m² · suelo Suelo_Madera_2x2</text>
+<circle cx='212.6' cy='128.4' r='9' fill='#7f8c8d' stroke='#fff' stroke-width='1.5'/><text x='212.6' y='132.4' font-size='11' font-weight='700' fill='#fff' text-anchor='middle'>P</text>
+<circle cx='895.7' cy='167.5' r='9' fill='#16a085' stroke='#fff' stroke-width='1.5'/><text x='895.7' y='171.5' font-size='11' font-weight='700' fill='#fff' text-anchor='middle'>C</text>
+<circle cx='677.2' cy='432' r='9' fill='#2c3e50' stroke='#fff' stroke-width='1.5'/><text x='677.2' y='436' font-size='11' font-weight='700' fill='#fff' text-anchor='middle'>i</text>
+<circle cx='467.9' cy='356.1' r='9' fill='#d35400' stroke='#fff' stroke-width='1.5'/><text x='467.9' y='360.1' font-size='11' font-weight='700' fill='#fff' text-anchor='middle'>A</text>
+<circle cx='93' cy='128.4' r='9' fill='#7f8c8d' stroke='#fff' stroke-width='1.5'/><text x='93' y='132.4' font-size='11' font-weight='700' fill='#fff' text-anchor='middle'>P</text>
+<circle cx='242.5' cy='128.4' r='9' fill='#7f8c8d' stroke='#fff' stroke-width='1.5'/><text x='242.5' y='132.4' font-size='11' font-weight='700' fill='#fff' text-anchor='middle'>P</text>
+<circle cx='944' cy='115.98' r='9' fill='#2c3e50' stroke='#fff' stroke-width='1.5'/><text x='944' y='119.98' font-size='11' font-weight='700' fill='#fff' text-anchor='middle'>i</text>
+<circle cx='82.88' cy='344.6' r='9' fill='#d35400' stroke='#fff' stroke-width='1.5'/><text x='82.88' y='348.6' font-size='11' font-weight='700' fill='#fff' text-anchor='middle'>A</text>
+<circle cx='806' cy='349.2' r='9' fill='#8e44ad' stroke='#fff' stroke-width='1.5'/><text x='806' y='353.2' font-size='11' font-weight='700' fill='#fff' text-anchor='middle'>N</text>
+<circle cx='870.4' cy='174.4' r='9' fill='#8e44ad' stroke='#fff' stroke-width='1.5'/><text x='870.4' y='178.4' font-size='11' font-weight='700' fill='#fff' text-anchor='middle'>N</text>
+<circle cx='152.8' cy='128.4' r='9' fill='#7f8c8d' stroke='#fff' stroke-width='1.5'/><text x='152.8' y='132.4' font-size='11' font-weight='700' fill='#fff' text-anchor='middle'>P</text>
+<circle cx='661.1' cy='380.02' r='9' fill='#2c3e50' stroke='#fff' stroke-width='1.5'/><text x='661.1' y='384.02' font-size='11' font-weight='700' fill='#fff' text-anchor='middle'>i</text>
+<circle cx='856.6' cy='327.12' r='9' fill='#16a085' stroke='#fff' stroke-width='1.5'/><text x='856.6' y='331.12' font-size='11' font-weight='700' fill='#fff' text-anchor='middle'>C</text>
+<circle cx='888.8' cy='593' r='9' fill='#2c3e50' stroke='#fff' stroke-width='1.5'/><text x='888.8' y='597' font-size='11' font-weight='700' fill='#fff' text-anchor='middle'>i</text>
+<circle cx='688.7' cy='326.2' r='9' fill='#16a085' stroke='#fff' stroke-width='1.5'/><text x='688.7' y='330.2' font-size='11' font-weight='700' fill='#fff' text-anchor='middle'>C</text>
+<circle cx='879.6' cy='370.36' r='9' fill='#d35400' stroke='#fff' stroke-width='1.5'/><text x='879.6' y='374.36' font-size='11' font-weight='700' fill='#fff' text-anchor='middle'>A</text>
+<circle cx='93' cy='505.6' r='9' fill='#16a085' stroke='#fff' stroke-width='1.5'/><text x='93' y='509.6' font-size='11' font-weight='700' fill='#fff' text-anchor='middle'>C</text>
+<circle cx='392' cy='340' r='9' fill='#2c3e50' stroke='#fff' stroke-width='1.5'/><text x='392' y='344' font-size='11' font-weight='700' fill='#fff' text-anchor='middle'>i</text>
+<circle cx='635.8' cy='380.48' r='9' fill='#d35400' stroke='#fff' stroke-width='1.5'/><text x='635.8' y='384.48' font-size='11' font-weight='700' fill='#fff' text-anchor='middle'>A</text>
+<circle cx='93' cy='450.4' r='9' fill='#16a085' stroke='#fff' stroke-width='1.5'/><text x='93' y='454.4' font-size='11' font-weight='700' fill='#fff' text-anchor='middle'>C</text>
+<circle cx='152.8' cy='128.4' r='9' fill='#16a085' stroke='#fff' stroke-width='1.5'/><text x='152.8' y='132.4' font-size='11' font-weight='700' fill='#fff' text-anchor='middle'>C</text>
+<circle cx='925.6' cy='326.2' r='9' fill='#d35400' stroke='#fff' stroke-width='1.5'/><text x='925.6' y='330.2' font-size='11' font-weight='700' fill='#fff' text-anchor='middle'>A</text>
+<circle cx='727.8' cy='373.12' r='9' fill='#16a085' stroke='#fff' stroke-width='1.5'/><text x='727.8' y='377.12' font-size='11' font-weight='700' fill='#fff' text-anchor='middle'>C</text>
+<circle cx='502.4' cy='220.4' r='9' fill='#2c3e50' stroke='#fff' stroke-width='1.5'/><text x='502.4' y='224.4' font-size='11' font-weight='700' fill='#fff' text-anchor='middle'>i</text>
+<circle cx='182.7' cy='128.4' r='9' fill='#7f8c8d' stroke='#fff' stroke-width='1.5'/><text x='182.7' y='132.4' font-size='11' font-weight='700' fill='#fff' text-anchor='middle'>P</text>
+<circle cx='461' cy='445.8' r='9' fill='#8e44ad' stroke='#fff' stroke-width='1.5'/><text x='461' y='449.8' font-size='11' font-weight='700' fill='#fff' text-anchor='middle'>N</text>
+<circle cx='443.98' cy='225' r='9' fill='#d35400' stroke='#fff' stroke-width='1.5'/><text x='443.98' y='229' font-size='11' font-weight='700' fill='#fff' text-anchor='middle'>A</text>
+<circle cx='122.9' cy='128.4' r='9' fill='#7f8c8d' stroke='#fff' stroke-width='1.5'/><text x='122.9' y='132.4' font-size='11' font-weight='700' fill='#fff' text-anchor='middle'>P</text>
+<circle cx='944' cy='174.4' r='9' fill='#8e44ad' stroke='#fff' stroke-width='1.5'/><text x='944' y='178.4' font-size='11' font-weight='700' fill='#fff' text-anchor='middle'>N</text>
+<circle cx='957.8' cy='146.8' r='9' fill='#2c3e50' stroke='#fff' stroke-width='1.5'/><text x='957.8' y='150.8' font-size='11' font-weight='700' fill='#fff' text-anchor='middle'>i</text>
+<circle cx='918.7' cy='179' r='9' fill='#16a085' stroke='#fff' stroke-width='1.5'/><text x='918.7' y='183' font-size='11' font-weight='700' fill='#fff' text-anchor='middle'>C</text>
+<circle cx='443.52' cy='321.6' r='9' fill='#2c3e50' stroke='#fff' stroke-width='1.5'/><text x='443.52' y='325.6' font-size='11' font-weight='700' fill='#fff' text-anchor='middle'>i</text>
+<circle cx='461' cy='491.8' r='9' fill='#16a085' stroke='#fff' stroke-width='1.5'/><text x='461' y='495.8' font-size='11' font-weight='700' fill='#fff' text-anchor='middle'>C</text>
+<circle cx='755.4' cy='314.7' r='9' fill='#2c3e50' stroke='#fff' stroke-width='1.5'/><text x='755.4' y='318.7' font-size='11' font-weight='700' fill='#fff' text-anchor='middle'>i</text>
+<circle cx='300' cy='432' r='9' fill='#2c3e50' stroke='#fff' stroke-width='1.5'/><text x='300' y='436' font-size='11' font-weight='700' fill='#fff' text-anchor='middle'>i</text>
+<circle cx='962.4' cy='404.4' r='9' fill='#7f8c8d' stroke='#fff' stroke-width='1.5'/><text x='962.4' y='408.4' font-size='11' font-weight='700' fill='#fff' text-anchor='middle'>P</text>
+<circle cx='490.9' cy='498.7' r='9' fill='#d35400' stroke='#fff' stroke-width='1.5'/><text x='490.9' y='502.7' font-size='11' font-weight='700' fill='#fff' text-anchor='middle'>A</text>
+<g transform='translate(1090,110)'><circle r='18' fill='#fff' stroke='#333'/><path d='M0,-14 L6,7 L0,3 L-6,7 z' fill='#c0392b'/><text y='-22' font-size='13' font-weight='700' text-anchor='middle'>N</text></g>
+<rect x='1072' y='150' width='92' height='6' fill='#222'/><text x='1072' y='172' font-size='11'>2 m (1 módulo)</text>
+<text x='1070' y='210' font-size='15' font-weight='700' fill='#1f4d2b'>Prefabs de cada tramo de 2 m</text>
+<text x='1070' y='232' font-size='13'><tspan font-weight='700'>W</tspan>  Pared_2m</text>
+<text x='1070' y='254' font-size='13'><tspan font-weight='700'>V</tspan>  Pared_Ventana_2m</text>
+<text x='1070' y='276' font-size='13'><tspan font-weight='700'>D</tspan>  Pared_Puerta_2m (Door)</text>
+<text x='1070' y='298' font-size='13'><tspan font-weight='700'>O</tspan>  Pared_Hueco_2m</text>
+<text x='1070' y='320' font-size='13'><tspan font-weight='700'>—</tspan>  Pilar_Esquina en las 4 esquinas</text>
+<text x='1070' y='342' font-size='13'><tspan font-weight='700'>—</tspan>  Techo_2x2 en cada celda</text>
+<circle cx='1078' cy='368' r='8' fill='#8e44ad'/><text x='1078' y='372' font-size='10' font-weight='700' fill='#fff' text-anchor='middle'>N</text><text x='1092' y='372' font-size='12'>Conversar: NPC (recepcionista, camareros)</text>
+<circle cx='1078' cy='388' r='8' fill='#2d6cdf'/><text x='1078' y='392' font-size='10' font-weight='700' fill='#fff' text-anchor='middle'>T</text><text x='1092' y='392' font-size='12'>Empezar hoyo (salida)</text>
+<circle cx='1078' cy='408' r='8' fill='#16a085'/><text x='1078' y='412' font-size='10' font-weight='700' fill='#fff' text-anchor='middle'>C</text><text x='1092' y='412' font-size='12'>Coger: refrescos, bolas, palos, trofeo</text>
+<circle cx='1078' cy='428' r='8' fill='#2c3e50'/><text x='1078' y='432' font-size='10' font-weight='700' fill='#fff' text-anchor='middle'>i</text><text x='1092' y='432' font-size='12'>Leer: carteles y fichas</text>
+<circle cx='1078' cy='448' r='8' fill='#d35400'/><text x='1078' y='452' font-size='10' font-weight='700' fill='#fff' text-anchor='middle'>A</text><text x='1092' y='452' font-size='12'>Activar: interruptores, gramola, tele, grifos, caja y timbre</text>
+<circle cx='1078' cy='468' r='8' fill='#7f8c8d'/><text x='1078' y='472' font-size='10' font-weight='700' fill='#fff' text-anchor='middle'>P</text><text x='1092' y='472' font-size='12'>Abrir: puertas y taquillas</text>
+</svg>

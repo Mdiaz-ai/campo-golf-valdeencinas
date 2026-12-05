@@ -1,0 +1,87 @@
+| Carpeta | Prefab | Usos en la escena |
+|---|---|---|
+| Arquitectura | Escalones_2m | 2 |
+| Arquitectura | Pared_2m | 29 |
+| Arquitectura | Pared_Hueco_2m | 1 |
+| Arquitectura | Pared_Madera_2m | 8 |
+| Arquitectura | Pared_Madera_Hueco_2m | en tiempo de ejecución |
+| Arquitectura | Pared_Madera_Puerta_2m | 2 |
+| Arquitectura | Pared_Madera_Ventana_2m | 4 |
+| Arquitectura | Pared_Puerta_2m | 8 |
+| Arquitectura | Pared_Ventana_2m | 13 |
+| Arquitectura | Pilar_Esquina | 4 |
+| Arquitectura | Pilar_Madera_Esquina | 4 |
+| Arquitectura | Rampa_2m | 2 |
+| Arquitectura | Suelo_Baldosa_2x2 | 42 |
+| Arquitectura | Suelo_Madera_2x2 | 30 |
+| Arquitectura | Tarima_2x2 | 20 |
+| Arquitectura | Techo_2x2 | 60 |
+| Arquitectura | Techo_Madera_2x2 | 12 |
+| Mobiliario | Banco | 6 |
+| Mobiliario | Barra_Bar_2m | 5 |
+| Mobiliario | Botellero | 1 |
+| Mobiliario | Cafetera | 1 |
+| Mobiliario | Caja_Registradora | 1 |
+| Mobiliario | Cuadro_Cabana | 1 |
+| Mobiliario | Cuadro_Hoyo1 | 1 |
+| Mobiliario | Escritorio | 1 |
+| Mobiliario | Estanteria | 2 |
+| Mobiliario | Gramola | 1 |
+| Mobiliario | Grifo_Bar | 1 |
+| Mobiliario | Grifo_Cerveza | 1 |
+| Mobiliario | Interruptor | 2 |
+| Mobiliario | Lampara_Colgante | 3 |
+| Mobiliario | Lampara_Techo | 7 |
+| Mobiliario | Lavabo | 1 |
+| Mobiliario | Maceta | 2 |
+| Mobiliario | Mesa | 7 |
+| Mobiliario | Mostrador_2m | 2 |
+| Mobiliario | Mueble_Trasbarra | 1 |
+| Mobiliario | Nevera_Refrescos_Cola | 1 |
+| Mobiliario | Nevera_Refrescos_Limon | 1 |
+| Mobiliario | Ordenador | 1 |
+| Mobiliario | Pizarra_Menu | 1 |
+| Mobiliario | Servilletero | 2 |
+| Mobiliario | Silla | 13 |
+| Mobiliario | Sombrilla | 4 |
+| Mobiliario | Taburete | 7 |
+| Mobiliario | Taquilla | 7 |
+| Mobiliario | Television | 1 |
+| Mobiliario | Timbre | 1 |
+| Campo | Arbol_Encina | 19 |
+| Campo | Arbol_Encina_B | 18 |
+| Campo | Arbol_Encina_C | 15 |
+| Campo | Arbol_Pino | 8 |
+| Campo | Arbol_Pino_B | 15 |
+| Campo | Arco_Entrada | 1 |
+| Campo | Bandera_Hoyo | 2 |
+| Campo | Bandera_Practica | 3 |
+| Campo | Carrito_Golf | 3 |
+| Campo | Cartel_Info | 12 |
+| Campo | Fuente | 1 |
+| Campo | Lago | 1 |
+| Campo | Mastil_Club | 1 |
+| Campo | Papelera | 7 |
+| Campo | Puente_Madera | 1 |
+| Campo | Seto_2m | 8 |
+| Campo | Tee_Salida | 2 |
+| Campo | Valla_4m | 76 |
+| Juego | Bola_Golf | 1 |
+| Juego | Bola_Practica | en tiempo de ejecución |
+| Juego | Botella_Agua | en tiempo de ejecución |
+| Juego | Cana_Cerveza | 1 |
+| Juego | Cesta_Bolas | 1 |
+| Juego | Jugador | 1 |
+| Juego | Marcador_Bola | 1 |
+| Juego | NPC_Camarera | 1 |
+| Juego | NPC_Camarero | 1 |
+| Juego | NPC_Cliente_A | 1 |
+| Juego | NPC_Cliente_B | 1 |
+| Juego | NPC_Golfista | 1 |
+| Juego | NPC_Recepcionista | 1 |
+| Juego | Palo_Golf | 2 |
+| Juego | Refresco_Cola | en tiempo de ejecución |
+| Juego | Refresco_Limon | en tiempo de ejecución |
+| Juego | Taza_Cafe | 1 |
+| Juego | Toalla | 1 |
+| Juego | Trofeo | 1 |
