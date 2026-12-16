@@ -14,7 +14,7 @@ Es un pitch & putt pequeño con dos hoyos, una casa club y un bar de madera entr
 |---|---|
 | Miguel Díaz | Diseño del espacio, plano, golf (bola, hoyos, marcador) |
 | Juan Esteban de la Iglesia | *(por completar)* |
-| *(compañero/a 3)* | *(…)* |
+| Germán Ruiz Cabello | *(por completar)* |
 
 ## Versión de Unity
 
